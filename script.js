@@ -99,7 +99,7 @@ function buildMessage(data) {
   const del = getDelivery();
   const deliveryLabel = del === 60 ? "ঢাকার ভিতরে" : "ঢাকার বাইরে";
 
-  return `🛒 *নতুন অর্ডার - গাঁওঘর*
+  return `🛒 *নতুন অর্ডার - মালেরঘর*
 
 *পণ্য:* ${currentProduct.name}
 *পরিমাণ:* ${qty} টি
@@ -144,6 +144,6 @@ form.addEventListener("submit", e => {
 });
 
 document.getElementById("floatWa").href =
-  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("আসসালামু আলাইকুম, আমি গাঁওঘর থেকে জানতে চাই...")}`;
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("আসসালামু আলাইকুম, আমি মালেরঘর থেকে জানতে চাই...")}`;
 
 renderProducts();
