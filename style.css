@@ -1,0 +1,110 @@
+:root {
+  --honey: #D98E04;
+  --honey-dark: #A86A00;
+  --bark: #3B2A1A;
+  --cream: #FFF8EC;
+  --leaf: #4E6B3A;
+  --muted: #7A6A58;
+}
+
+body {
+  font-family: 'Hind Siliguri', sans-serif;
+  background: var(--cream);
+  color: var(--bark);
+}
+
+.brand-font { font-family: 'Yatra One', cursive; }
+
+.navbar { background: var(--bark); }
+.navbar-brand { color: #FFD27A !important; font-size: 1.6rem; }
+
+.hero {
+  background: linear-gradient(120deg, #FCE7B2 0%, var(--cream) 70%);
+  padding: 90px 0 70px;
+  border-bottom: 1px solid #EBD8B5;
+}
+.hero h1 { font-size: 2.6rem; line-height: 1.3; }
+.hero p { color: var(--muted); font-size: 1.1rem; }
+
+.badge-pure { background: var(--leaf); }
+
+.btn-honey {
+  background: var(--honey);
+  color: #fff;
+  border: none;
+  font-weight: 500;
+}
+.btn-honey:hover { background: var(--honey-dark); color: #fff; }
+
+.product-card {
+  border: none;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(59, 42, 26, 0.08);
+  overflow: hidden;
+  height: 100%;
+}
+.product-img {
+  height: 220px;
+  background: #FFF4D6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5.5rem;
+}
+.price { color: var(--honey-dark); font-weight: 700; font-size: 1.25rem; }
+
+.section-title {
+  font-family: 'Yatra One', cursive;
+  text-align: center;
+  margin-bottom: 8px;
+}
+.section-line {
+  width: 70px;
+  height: 4px;
+  background: var(--honey);
+  margin: 0 auto 40px;
+  border-radius: 4px;
+}
+
+.modal-content { border: none; border-radius: 16px; }
+
+.total-box {
+  background: #FFF4D6;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.wa-btn { background: #25D366; color: #fff; border: none; font-weight: 500; }
+.wa-btn:hover { background: #1DA851; color: #fff; }
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--honey);
+  box-shadow: 0 0 0 0.2rem rgba(217, 142, 4, 0.2);
+}
+
+footer { background: var(--bark); color: #EBD8B5; }
+
+.float-wa {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+}
+
+@media (max-width: 576px) {
+  .hero h1 { font-size: 2rem; }
+  .product-img { height: 180px; font-size: 4.5rem; }
+}
